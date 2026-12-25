@@ -1,17 +1,13 @@
-[
-  {
-    "datetime": 1797519614,
-    "files": [
-      {
-        "filename": "lineage-24.0-20261217-UNOFFICIAL-hoang-athena.zip",
-        "os_sdk_level": 37,
-        "sha256": "1d7c2c1f011aec0187b50543064e04863984aacf7bbf176ad4cdc6383cd13069",
-        "size": 1519812491,
-        "url": "https://github.com/nghoang290390-dotcom/LineageOS-24-for-BlackberryKey2/releases/download/hoangv1/lineage-24.0-20261217-UNOFFICIAL-hoang-athena.zip",
-        "os_patch_level": "2026-09-01"
-      }
-    ],
-    "type": "UNOFFICIAL",
-    "version": "24.0"
-  }
-]
+{
+  "response": [
+    {
+      "datetime": 1798188366,
+      "filename": "lineage-24.0-20261225-UNOFFICIAL-hoang-athena.zip",
+      "id": "fc0ece62d1d32a33ae599b4c20fb92b15a5a63216164999ce363c1ddb1033dca",
+      "romtype": "UNOFFICIAL",
+      "size": 1520052156,
+      "url": "https://github.com/nghoang290390-dotcom/LineageOS-24-for-BlackberryKey2/releases/download/hoangv2/lineage-24.0-20261225-UNOFFICIAL-hoang-athena.zip",
+      "version": "24.0"
+    }
+  ]
+}
